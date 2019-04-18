@@ -5,8 +5,7 @@ geniushub:
   username: username
   password: password
 ```
-
-
+... use the **voluptuous** schema:
 ```python
 DOMAIN = 'geniushub'
 
@@ -30,7 +29,7 @@ CONFIG_SCHEMA = vol.Schema({
     )
 }, extra=vol.ALLOW_EXTRA)
 ```
-and the following code: 
+... and the following code: 
 ```python
 kwargs = dict(hass_config[DOMAIN])
 if CONF_HOST in kwargs:
