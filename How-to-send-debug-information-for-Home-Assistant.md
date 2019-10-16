@@ -4,14 +4,8 @@ To resolve your issue, I ask to see your raw JSON - if your willing to do that, 
 ```yaml
 logger:
   default: info  # turn off debug messages, generally...
-
   logs:
     homeassistant.components.geniushub: debug  # these can be big!
-#   homeassistant.components.geniushub.binary_sensor: debug
-#   homeassistant.components.geniushub.climate: debug
-#   homeassistant.components.geniushub.sensor: debug
-#   homeassistant.components.geniushub.water_heater: debug
-#   geniushubclient: info
 ```
 
 When you restart HA with the above logging, you will see two (quite long) lines of raw JSON:
