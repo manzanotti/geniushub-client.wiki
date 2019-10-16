@@ -20,6 +20,12 @@ client._devices = [{'addr': '10', 'childNodes': {'_cfg': {'addr':  ...
 
 Using a text editor, or simply via cut-and-paste, copy each line to its own file, say **raw_zones.json** and **raw_devices.json**. It may be useful to know that, on my system at least, these files are 200 KB and 100 KB, respectively.
 
+Once option might be:
+```bash 
+cat ~/.homeassistant/home-assistant.log | grep client._zones | head -n 1 > raw_zones.json
+cat ~/.homeassistant/home-assistant.log | grep client._devices | head -n 1 > raw_devices.json
+```
+
 Finally, PM me a link (e.g. Dropbox, Google Drive) to the two files via:
  - https://community.home-assistant.io/u/zxdavb, or 
  - https://forum.geniushub.co.uk/u/zxdavb
