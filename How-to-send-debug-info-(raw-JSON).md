@@ -1,5 +1,3 @@
-# Raw JSON
-
 Converting GeniusHub's undocumented JSON into the official v1 API is not a trivial exercise (just look at the code) - issues may still occur, especially with edge cases.
 
 To resolve your issue, I might ask to see your raw JSON - if you're willing to do that, use one of the two methods below.
