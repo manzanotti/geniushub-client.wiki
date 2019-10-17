@@ -1,6 +1,6 @@
-Converting v3 API JSON into v1 API JSON is not a trivial exercise (just look at the code).
+Converting GeniusHub's v3 API JSON into v1 API JSON is not a trivial exercise (just look at the code).
 
-To resolve your issue, I ask to see your raw JSON - if your willing to do that, then the following to your **configuration.yaml**:
+To resolve your issue, I'll need to see your raw JSON - if you're willing to do that, then add the following to Home Assistant's **configuration.yaml**:
 ```yaml
 logger:
   default: info  # turn off debug messages, generally...
