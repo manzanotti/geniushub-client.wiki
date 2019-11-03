@@ -6,7 +6,7 @@ The idea is to have two files, say **raw_zones.json** and **raw_devices.json**. 
 
 Please avoid posting this JSON publicly - it can contain data you may wish to keep private (e.g. your address).
 
-Once you have created these files, _PM _me a link to them (e.g. Dropbox, Google Drive) via:
+Once you have created these files, _PM_ me a link to them (e.g. Dropbox, Google Drive) via:
  - https://gitter.im/geniushub-client/community 
  - https://community.home-assistant.io/u/zxdavb
  - https://forum.geniushub.co.uk/u/zxdavb
