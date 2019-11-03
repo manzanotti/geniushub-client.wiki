@@ -4,6 +4,8 @@ To resolve your issue, I might ask to see your raw JSON - if you're willing to d
 
 The idea is to have two files, say **raw_zones.json** and **raw_devices.json**. It may be useful to know that, on my system at least, these files are 200 KB and 100 KB, respectively.
 
+Please avoid posting this JSON publicly - it can contain data you may wish to keep private (e.g. your address).
+
 Once you have created these files, PM me a link to them (e.g. Dropbox, Google Drive) via:
  - https://gitter.im/geniushub-client/community 
  - https://community.home-assistant.io/u/zxdavb
