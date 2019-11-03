@@ -5,7 +5,8 @@ To resolve your issue, I might ask to see your raw JSON - if you're willing to d
 The idea is to have two files, say **raw_zones.json** and **raw_devices.json**. It may be useful to know that, on my system at least, these files are 200 KB and 100 KB, respectively.
 
 Once you have created these files, PM me a link to them (e.g. Dropbox, Google Drive) via:
- - https://community.home-assistant.io/u/zxdavb, or 
+ - https://gitter.im/geniushub-client/community 
+ - https://community.home-assistant.io/u/zxdavb
  - https://forum.geniushub.co.uk/u/zxdavb
 
 ## Method 1: the GH client tool
